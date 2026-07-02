@@ -1,0 +1,22 @@
+{
+  "ir_tx_pin":       44,
+  "ir_tx_ext_pin":   6,
+  "ir_rx_pin":       39,
+  "ir_output_mode":  0,
+  "web_enabled":     true,
+  "tcp_enabled":     true,
+  "sd_cs_pin":       12,
+  "sd_clk_pin":      40,
+  "sd_miso_pin":     39,
+  "sd_mosi_pin":     14,
+  "led_pin":         21,
+  "_comment": {
+    "ir_tx_pin":      "内置 IR 发送引脚 (Cardputer 板载 IR LED = GPIO44)",
+    "ir_tx_ext_pin":  "外置 IR 发送引脚 (扩展板, 默认 GPIO6)",
+    "ir_rx_pin":      "IR 接收引脚 (默认 GPIO39)",
+    "ir_output_mode": "0=内置 IR LED; 1=外置扩展板",
+    "web_enabled":    "是否启动 SoftAP + Web 终端 (SSID: CardputerADV / 密码: 12345678 / IP: 192.168.4.1)",
+    "tcp_enabled":    "是否启动 TCP 模式 B (端口 8080, 兼容 upload_bins.py remote)",
+    "sd_*_pin":       "SD 卡 SPI 引脚 (Cardputer 默认 CS=12 CLK=40 MISO=39 MOSI=14)"
+  }
+}
